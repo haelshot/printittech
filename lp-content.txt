@@ -1,0 +1,5 @@
+Successfully created admin user:
+  Username: admin
+  Password: admin
+  Email: admin@get-itprint.com
+  ⚠️  Please change the password after first login!

@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body {
+  background-color: #FAFAFA;
+  color: #121212;
+}
+
+.btn-primary {
+  background-color: #C4161C;
+  color: white;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 200ms;
+}
+
+.btn-primary:hover {
+  background-color: #A81217;
+}
+
+.btn-outline {
+  border: 2px solid #C4161C;
+  color: #C4161C;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 200ms;
+}
+
+.btn-outline:hover {
+  background-color: #C4161C;
+  color: white;
+}
